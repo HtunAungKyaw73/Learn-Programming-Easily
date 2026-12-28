@@ -2,6 +2,8 @@
 
 > A worked example of a complete feature: per-article table of contents with a sticky side-rail, scroll-spy highlighting, and a mobile fallback. Small enough to understand fully, rich enough to show the patterns.
 
+> ⚠️ **Later evolution:** the desktop side-rail and scroll-spy described here were replaced by a collapsed outline rail. The parser, heading ids, and anchor CSS are unchanged — see [Chapter 12 — ToC Outline Rail](12-toc-outline-rail.md).
+
 This chapter is more of a **case study** than the others — if you read one phase end to end to see how a feature is actually built here, make it this one. The plan and spec live at [`2026-06-25-toc.md`](../superpowers/plans/2026-06-25-toc.md) and [`2026-06-25-toc-design.md`](../superpowers/specs/2026-06-25-toc-design.md).
 
 ## The problem
