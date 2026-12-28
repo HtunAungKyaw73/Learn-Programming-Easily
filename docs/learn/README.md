@@ -66,6 +66,7 @@ This is a **single-author CMS** for publishing programming articles. It was firs
 | 9 | [Table of Contents](09-table-of-contents.md) | Per-article ToC with scroll-spy — a full feature walkthrough |
 | 10 | [DB-Backed Content](10-db-content-migration.md) | Moving bodies file→Postgres for publish-without-deploy (on-demand ISR) — supersedes the file model in chs. 2 & 6 |
 | 11 | [GFM Table Support](11-gfm-table-support.md) | Adding `remark-gfm` so pipe-delimited Markdown tables render in MDX article bodies |
+| 12 | [ToC Outline Rail](12-toc-outline-rail.md) | Collapsed dash rail with a hover card, and reliable scroll tracking — supersedes the side-rail in ch. 9 |
 
 ## Tech stack at a glance
 
