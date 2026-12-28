@@ -174,7 +174,9 @@ body {
   }
 }
 .fade-in {
-  animation: fade-in 0.4s ease both;
+  /* Not `both`: a transform animation that stays in effect would make this
+     element the containing block for fixed descendants (the outline rail). */
+  animation: fade-in 0.4s ease backwards;
 }
 @media (prefers-reduced-motion: reduce) {
   .fade-in {
